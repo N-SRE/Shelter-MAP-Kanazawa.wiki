@@ -7,3 +7,4 @@ http://shirae.e3.valueserver.jp/shelter_map_kanazawa/index.html
 
 ### 災害情報RSS
 http://www.bousai.pref.ishikawa.jp/index.html
+http://bizsearch-asp.accelatech.com/bizasp/index.php?a=ANRS001&corpId=atc150005
